@@ -353,12 +353,9 @@
       "versions": [
         {
           "version": "0.3.1",
-          "publishTimestamp": 1796072400,
+          "publishTimestamp": 1796073000,
           "source": {
-            "type": "git",
-            "url": "https://github.com/Lime634/dsh-flywheel",
-            "commit": "3f4caf217bc52fc288e48e3cab27d1bc6a09ad75",
-            "path": "plugin"
+            "type": "npm"
           },
           "engines": {
             "dsh": "*"

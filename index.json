@@ -321,7 +321,7 @@
       ]
     },
     {
-      "name": "@local/dsh-flywheel",
+      "name": "dsh-flywheel",
       "title": {
         "en": "Flywheel",
         "zh": "记忆飞轮"
@@ -353,11 +353,11 @@
       "versions": [
         {
           "version": "0.3.1",
-          "publishTimestamp": 1796068565,
+          "publishTimestamp": 1796072400,
           "source": {
             "type": "git",
             "url": "https://github.com/Lime634/dsh-flywheel",
-            "commit": "78a69a9ce5ff1f3158288e8ce7834da4de6c2987",
+            "commit": "3f4caf217bc52fc288e48e3cab27d1bc6a09ad75",
             "path": "plugin"
           },
           "engines": {
